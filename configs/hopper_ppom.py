@@ -21,7 +21,8 @@ PARAMS = {
     "clip_observations" : [-1],
     "cpu": [True],
     "advanced_logging": [True],
-    "save_iters": [150]
+    "save_iters": [150],
+    "norm_states": [False]
 }
 
 all_configs = [{**BASE_CONFIG, **p} for p in dict_product(PARAMS)]
